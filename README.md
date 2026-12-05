@@ -1,4 +1,4 @@
-<!-- 👨‍💻 Alexander Isoev | SOC / Cybersecurity Analyst -->
+<!-- Alexander Isoev | SOC / Cybersecurity Analyst -->
 <p align="center">
   <img src="https://github.com/PurePootato/SOC-Incident-Reports/blob/main/real_time_hacker_attack_map.gif" width="700" alt="Real-time global cyber attack visualization">
 </p>
@@ -29,30 +29,30 @@
 
 ---
 
-## 🧠 About Me
+## About Me
 
-💡 I’m passionate about cybersecurity, incident response, and digital forensics.  
+I’m passionate about cybersecurity, incident response, and digital forensics.  
 I focus on **real-world SOC operations** — investigating web attacks, malware, and PowerShell-based intrusions.  
 My goal is to **detect, analyze, and neutralize** threats before they escalate.
 
-- 🔍 Experienced with **SIEM tools** (QRadar, Splunk) for log correlation & triage  
-- 🛡️ Skilled in **EDR investigation** using CrowdStrike Falcon  
-- ⚔️ MITRE ATT&CK focused — mapping adversary behavior and improving detections  
-- 🧩 Love turning complex incidents into structured case reports  
-- 💬 Fluent in both **English** and **Russian**
+- Experienced with **SIEM tools** (QRadar, Splunk) for log correlation & triage  
+- Skilled in **EDR investigation** using CrowdStrike Falcon  
+- MITRE ATT&CK focused — mapping adversary behavior and improving detections  
+- Love turning complex incidents into structured case reports  
+- Fluent in both **English** and **Russian**
 
 ---
 
-## 🧩 Featured Projects
+## Featured Projects
 
 | Repository | Description | Tools / Focus |
 |-------------|--------------|----------------|
-| [🛡️ **SOC-Incident-Reports**](https://github.com/PurePootato/SOC-Incident-Reports) | Real-world style SOC investigations — log triage, MITRE ATT&CK mapping, and containment recommendations | `QRadar`, `Splunk`, `Suricata`, `CrowdStrike`, `MITRE ATT&CK` |
-| [📁 **Cybersecurity Portfolio**](https://github.com/PurePootato/portfolioAlexanderIsoev/blob/main/SOC_Portfolio_Alexander__Isoev.pdf) | Visual portfolio showcasing my SOC workflow, PowerShell investigations, and documented incidents. | `SOC Workflow`, `Incident Reports`, `SIEM + EDR` |
+| [**SOC-Incident-Reports**](https://github.com/PurePootato/SOC-Incident-Reports) | Real-world style SOC investigations — log triage, MITRE ATT&CK mapping, and containment recommendations | `QRadar`, `Splunk`, `Suricata`, `CrowdStrike`, `MITRE ATT&CK` |
+| [**Cybersecurity Portfolio**](https://purepootato.github.io/) | Visual portfolio showcasing my SOC workflow, PowerShell investigations, and documented incidents. | `SOC Workflow`, `Incident Reports`, `SIEM + EDR` |
 
 ---
 
-## 🧰 Tools & Technologies
+## Tools & Technologies
 
 | Category | Tools |
 |-----------|-------|
@@ -64,25 +64,23 @@ My goal is to **detect, analyze, and neutralize** threats before they escalate.
 | **Scripting & Analysis** | PowerShell · Python (Basic for parsing & automation) |
 | **Automation / Scripting** | PowerShell · Python (automation & enrichment scripts) |
 
-<sub>🧠 *Tools selected for realism — all case examples follow MITRE ATT&CK mapping.*</sub>
+<sub>*Tools selected for realism — all case examples follow MITRE ATT&CK mapping.*</sub>
 
 ---
 
-## ⚡ Highlighted Skills
+## Highlighted Skills
 
-- 🔎 Incident triage & investigation  
-- 🧬 Log correlation & anomaly detection  
-- 🧠 MITRE ATT&CK mapping  
-- 🧰 IOC enrichment & threat intelligence lookups  
-- 🧹 Host forensics & evidence preservation  
-- 🧱 Writing structured JIRA-style incident tickets  
-- 🪟 Windows system analysis (PowerShell, registry, tasks)
+- Incident triage & investigation  
+- Log correlation & anomaly detection  
+- MITRE ATT&CK mapping  
+- IOC enrichment & threat intelligence lookups  
+- Host forensics & evidence preservation  
+- Writing structured JIRA-style incident tickets  
+- Windows system analysis (PowerShell, registry, tasks)
 
 ---
 
-## 🧭 My Approach to Security
-
-> “A good SOC analyst doesn’t chase alerts — they connect the dots and build context.”  
+## My Approach to Security
 
 I believe in:
 - Clarity in documentation  
@@ -92,7 +90,7 @@ I believe in:
 
 ---
 
-## 📫 Connect with Me
+## Connect with Me
 Feel free to reach out for SOC collaboration, blue team projects, or technical discussions.
 <p align="center">
   <a href="https://linkedin.com/in/alexanderisoev" target="_blank" rel="noopener">
@@ -106,6 +104,5 @@ Feel free to reach out for SOC collaboration, blue team projects, or technical d
 ---
 
 <p align="center">
-  <i>📘 “Real-world security starts with visibility — and visibility begins with good analysis.”</i><br>
-  <b>© 2025 Alexander Isoev — SOC / Cybersecurity Analyst</b>
+  <b>© 2026 Alexander Isoev — SOC / Cybersecurity Analyst</b>
 </p>
